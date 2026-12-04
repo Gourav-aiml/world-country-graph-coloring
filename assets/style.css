@@ -1,0 +1,184 @@
+/* World Graph Coloring — Dashboard styling ("Ocean Gradient" theme,
+   matching the P2/P3 presentation decks) */
+
+:root {
+  --deep: #065A82;
+  --teal: #1C7293;
+  --midnight: #21295C;
+  --offwhite: #F4F7FA;
+  --ink: #1B1F27;
+  --muted: #5B6472;
+  --good: #1E8A5F;
+  --bad: #C0392B;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Calibri, Arial, sans-serif;
+  background: var(--offwhite);
+  color: var(--ink);
+}
+
+.app-container {
+  min-height: 100vh;
+}
+
+.header {
+  background: var(--midnight);
+  color: white;
+  padding: 24px 32px;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.app-subtitle {
+  margin: 6px 0 0 0;
+  color: #CADCFC;
+  font-size: 14px;
+}
+
+.main-row {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  align-items: flex-start;
+}
+
+.left-panel {
+  flex: 0 0 260px;
+  background: white;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.center-panel {
+  flex: 1 1 auto;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  min-width: 0;
+}
+
+.right-panel {
+  flex: 0 0 320px;
+  background: white;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.left-panel h3, .right-panel h3, .right-panel h4 {
+  margin-top: 0;
+  color: var(--midnight);
+}
+
+.left-panel label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 14px 0 6px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.primary-btn, .secondary-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: var(--deep);
+  color: white;
+}
+
+.primary-btn:hover { background: var(--midnight); }
+
+.secondary-btn {
+  background: var(--offwhite);
+  color: var(--deep);
+  border: 1px solid var(--deep);
+}
+
+.secondary-btn:hover { background: #e8eef2; }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.stat-card {
+  background: var(--offwhite);
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--midnight);
+}
+
+.stat-label {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.comparison-table th {
+  background: var(--midnight);
+  color: white;
+  padding: 6px 8px;
+  text-align: left;
+}
+
+.comparison-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.hint-text {
+  font-size: 12.5px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.country-detail {
+  margin-top: 14px;
+  padding: 10px;
+  background: var(--offwhite);
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.country-detail h4 {
+  margin: 0 0 6px 0;
+  color: var(--deep);
+}
+
+.country-detail p {
+  margin: 4px 0;
+}
